@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height:90vh;
+            background-color: bisque;
+            font-weight: 500;
+            font-size: 200px;
+        }
+        #clock{
+            border:3px solid;
+            border-color: black;
+            background-color:rgb(225, 212, 194);
+        }
+        
+    </style>
+    
+</head>
+<body>
+    <div id="clock"height="100px"width="200px"></div>
+</body>
+<script>
+    function update(){
+        now=new Date();
+        hours=now.getHours();
+        minutes=now.getMinutes();
+        seconds=now.getSeconds();
+        
+        hours   = (hours   < 10 ? "0" + hours   : hours);
+      minutes = (minutes < 10 ? "0" + minutes : minutes);
+      seconds = (seconds < 10 ? "0" + seconds : seconds);
+        document.getElementById("clock").innerHTML=hours+":"+minutes+":"+seconds;
+    }
+    setInterval(update,1000);
+    update();
+
+</script>
+
+</html>

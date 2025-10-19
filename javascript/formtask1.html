@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: linear-gradient(to right,rgb(104, 180, 146),rgb(171, 211, 205));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height:90vh;
+            /* translate:30% 30%; */
+            
+        }
+        .div1{
+            height:300px;
+            width:370px;
+            background-color: rgb(83, 129, 125);
+            border-radius:20px;
+            
+            
+
+        }
+        input{
+            border-radius:10px;
+            height:20px;
+            border-color:black;
+        }
+        form{
+            
+            padding-left:10%;
+            padding-top:15%;
+
+        }
+        #chk{
+            height:15px;
+            width:15px;
+        }
+        /* #sub:hover{
+             background-color:blue;
+        } */
+        
+
+    </style>
+</head>
+<body>
+    <div class="div1">
+    <form action="#" method="post">
+     Name:   <input type="text"name="name" ><br><br>
+     Email:       <input type="email"name="email"required><br><br>
+     Password:<input type="password" name="pass" pattern="[a-z]{8,}"><br><br>
+     <input type="checkbox"id="chk"name="check">I ACCEPT THE TERMS AND CONDITION<br><br>
+     <button id="sub"disabled>
+        submit
+     </button>
+     <button>
+        reset
+     </button>
+    </form>
+    </div>
+    <script>
+        chk_btn=document.getElementById("chk");
+        sub_btn=document.getElementById("sub");
+        chk_btn.addEventListener("change",(event)=>{
+        if(chk_btn.checked){
+            sub_btn.removeAttribute("disabled");
+        }
+        else{
+            sub_btn.setAttribute("disabled","true")
+            
+        }});
+            
+    </script>
+</body>
+</html>

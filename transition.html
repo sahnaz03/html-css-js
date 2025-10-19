@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image:linear-gradient(to right,rgb(224, 159, 224),rgb(174, 174, 247));
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+        div{
+            height:200px;
+            width:200px;
+            background-color: blueviolet;
+            filter:drop-shadow(30px  30px 10px black);
+            transition:height 2s,width 3s,transform 2s;
+            transition-timing-function:ease-in;
+        }
+        div:hover{
+             transform:rotate(45deg);
+             height:150px;
+             width:150px;
+             
+
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+
+    </div>
+    
+</body>
+</html>

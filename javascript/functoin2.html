@@ -1,0 +1,31 @@
+<script>
+    a=Number(prompt("Enter the first value"));
+    b=Number(prompt("Enter the second value"));
+    o=prompt("enter the operator");
+    function addition(a,b){
+        return a+b;
+    }
+    function subtraction(a,b){
+        return a-b;
+    }
+    function multiply(a,b){
+        return a*b;
+    }
+    function division(a,b){
+        return a/b;
+    }
+    if(o=="+"){
+       document.write(addition(a,b));
+        
+    }
+    else if(o=="-"){
+        document.write(subtraction(a,b));
+    }
+    else if(o=="*"){
+        document.write(multiply(a,b));
+    }
+    else if(o=="/"){
+        document.write(division(a,b));
+    }
+
+</script>

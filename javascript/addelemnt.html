@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text"name="name"id="txt">
+    <button id="btn">Add</button>
+    
+    <div id="output"></div>
+</body>
+<script>
+    t=document.getElementById("txt")
+    b=document.getElementById("btn")
+    output = document.getElementById("output");
+    b.addEventListener("click",()=>{
+            p = document.createElement("p");
+            p.textContent = t.value; 
+            output.appendChild(p);            
+            t.value = ""; 
+            delbtn=document.createElement("button")
+            delbtn.textContent="delete";
+        });
+    delbtn.addEventListener("click",()=>{
+        output.removeChild(p);
+    });
+    
+    
+</script>
+</html>
